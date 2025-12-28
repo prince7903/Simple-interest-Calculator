@@ -1,1 +1,1 @@
-# Simple-interest-Calculator
+# github-final-project
